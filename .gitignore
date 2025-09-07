@@ -1,0 +1,36 @@
+# KiCad temporary files
+*.tmp
+*.bak
+*.bck
+*-bak
+*-cache.lib
+*-rescue.lib
+*-save.pro
+*-save.kicad_pcb
+*-cache.dcm
+fp-info-cache
+
+# KiCad lock files
+*.lck
+~*.kicad_pcb.lck
+~*.kicad_sch.lck
+
+# KiCad auto-saved files
+\#auto_saved_files#
+
+# KiCad backup files
+old*.kicad_pcb
+old*.kicad_sch
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
